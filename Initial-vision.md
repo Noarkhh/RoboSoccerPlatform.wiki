@@ -10,6 +10,10 @@ Serwer przyjmuje te informacje i w sposób większościowy, podliczając "głosy
 
 Głównym założeniem i celem zabawy jest wynagradzanie zgrania członków drużyny w dynamicznym środowisku, jakim jest mecz piłki robotów. Robot kontrolowany przez dobrze współpracującą drużynę będzie miał większe szasne na wymanewrowanie przeciwników i umieszczenie piłki w bramce.
 
+## Motywacja
+
+Celem projektu jest urozmaicenie i uatrakcyjnienie wydarzeń promujących AGH, takich jak dni otwarte czy noc naukowców.
+
 ## Analiza ryzyka
 
 Potencjalnymi zagrożeniami dla efektywnego rozwoju projektu mogą być:
