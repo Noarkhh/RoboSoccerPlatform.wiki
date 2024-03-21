@@ -12,7 +12,7 @@ Głównym założeniem i celem zabawy jest wynagradzanie zgrania członków dru�
 
 ## Motywacja
 
-Celem projektu jest urozmaicenie i uatrakcyjnienie wydarzeń promujących AGH, takich jak dni otwarte czy noc naukowców.
+Celem projektu jest urozmaicenie i uatrakcyjnienie wydarzeń promujących Akademię Górniczo-Hutniczą w Krakowie takich jak dni otwarte czy noc naukowców poprzez umożliwienie uczestnikom wzięcia udziału w rozgrywkach piłki nożnej robotów.
 
 ## Analiza ryzyka
 
