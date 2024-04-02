@@ -2,4 +2,6 @@ Jako organizator gry Piłki Robotów chcę mieć możliwość prostego zahostowa
 
 Jako organizator gry Piłki Robotów chcę mieć dostęp do panelu pozwalającego na kontrolowanie rozgrywki (Start, Pauza, Stop) w celu sprawnego ingerowania w rozgrywkę.
 
-Jako gracz Piłki Robotów chcę czuć, że moje moje decyzje mają wpływ na poruszanie się mojego robota w celu zwiększenia satysfakcji z rozgrywki
+Jako gracz Piłki Robotów chcę mieć możliwość intuicyjnego sterowania moim robotem poprzez interfejs dostępny na urządzenia mobilne w celu wygodnego wyrażania moich intencji ruchów robota.
+
+Jako gracz Piłki Robotów chcę, żeby moje decyzje miały wpływ na poruszanie się robota, aby czuć większą satysfakcję z rozgrywki.
