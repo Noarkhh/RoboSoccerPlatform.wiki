@@ -10,18 +10,30 @@ Głównym założeniem i celem zabawy jest wynagradzanie zgrania członków dru�
 
 ## Motywacja
 
-Jednym z celów projektu jest urozmaicenie i uatrakcyjnienie wydarzeń promujących Akademię Górniczo-Hutniczą w Krakowie takich jak dni otwarte czy noc naukowców poprzez umożliwienie uczestnikom wzięcia udziału w rozgrywkach piłki nożnej robotów. Platforma do rozgrywek może również służyć jako narzędzie wykorzystywane podczas zajęć dydaktycznych. Daje ona również szerokie pole do wykonywania różnych badań behawioralnych i socjologicznych na różnych demografiach.
+Jednym z celów projektu jest urozmaicenie i uatrakcyjnienie wydarzeń promujących Akademię Górniczo-Hutniczą w Krakowie takich jak dni otwarte czy noc naukowców poprzez umożliwienie uczestnikom wzięcia udziału w rozgrywkach piłki nożnej robotów. Platforma do rozgrywek może również służyć jako narzędzie wykorzystywane podczas zajęć dydaktycznych. Daje ona również szerokie pole do wykonywania różnych badań behawioralnych i socjologicznych na różnych demografiach. Przykładowe badania mogłoby dotyczyć:
+* Istotności komunikacji werbalnej w środowiskach gier zespołowych
+* Skuteczności różnych strategii i podejść do podziału ról w zespole, np. Jeden kapitan wydający polecenia reszcie; Wszyscy działają intuicyjnie, brak specjalnej struktury; Podział na sterujących kierunkiem i prędkością
 
 ## Analiza ryzyka
 
+
 Potencjalnymi zagrożeniami dla efektywnego rozwoju projektu mogą być:
-- Poważniejsze uszkodzenia mechaniczne robotów i boiska (małe ryzyko przy odpowiedniej konstrukcji boiska)
-- Zbyt duże opóźnienie komunikacji między:
-  - telefonami graczy i serwerem (średnie ryzyko)
-  - serwerem i robotami (średnie ryzyko)
-  - potencjalnym sposobem przeciwdziałania jest ograniczenie maksymalnej liczby graczy biorących udział w jednej rozgrywce.
-- Niewystarczająca prędkość serwera w przetwarzaniu i przekazywaniu poleceń graczy (W szczególności przy liczniejszych drużynach) - ten problem w którejkolwiek części procesu skutkowałaby opóźnioną reakcją robota na polecenia, co obniżałoby jakość rozgrywki i kontroli nad robotem. (małe ryzyko, przemyślany algorytm powinien zapobiec temu zagrożeniu)
-- Poczucie niskiej sprawczości przez graczy i niska satysfakcja z rozgrywki na skutek:
-  - za mało intuicyjnego sterowania (małe ryzyko)
-  - złego algorytmu agregującego (średnie ryzyko)
-  - sposobem na przeciwdziałanie temu zagrożeniu jest przeprowadzanie prób z pomocą testerów, którzy wyrażaliby opinie na temat satysfakcji z rozgrywki w jej aktualnym kształcie.
+
+1. Ryzyka związane z opóźnieniem:
+    - Zagrożenie - Opóźnienie w komunikacji sieciowej między elementami platformy (małe ryzyko)
+    - Rozwiązanie - Dobór odpowiedniej technologii z małym narzutem na szybkość komunikacji (sockety, websockety, longpolling)
+    - Zagrożenie -  Niewystarczająca prędkość serwera w przetwarzaniu i przekazywaniu poleceń graczy - ten problem w którejkolwiek części procesu skutkowałaby opóźnioną reakcją robota na polecenia, co obniżałoby jakość rozgrywki i kontroli nad robotem. (małe ryzyko) 
+    - Rozwiązanie - Odpowiednio zaprojektowana i zaprogramowana architektura serwera powinna zapobiec temu zagrożeniu
+2. Ryzyka, dotyczące doświadczeń użytkownika (UX):
+    - Zagrożenia:
+      - Za mało intuicyjne sterowanie (małe ryzyko)
+      - Zły algorytm agregujący (małe ryzyko)
+    - Rozwiązanie - Przeprowadzanie prób z pomocą testerów, którzy wyrażaliby opinie na temat satysfakcji z rozgrywki w jej aktualnym kształcie
+3. Ryzyka, dotyczące autonomicznego trybu działania robotów:
+    - Zagrożenie - Problemy z interpretacją odczytów z kamery (średnie/duże ryzyko) i lidara (małe ryzyko)
+    - Rozwiązanie - Zastosowanie odpowiednich bibliotek do przetwarzania obrazu i odczytów lidara
+    - Zagrożenie - Model/Heurystyka odpowiedzialna za grę będzie nieskuteczna (ryzyko duże)
+    - Rozwiązanie - Zbadanie istniejących rozwiązań, umożliwiających podobne działanie i stworzenie na ich podstawie naszego rozwiązania
+4. Ryzyka związane z uszkodzeniami mechanicznymi:
+    - Zagrożenie - Poważniejsze uszkodzenia mechaniczne robotów i boiska (małe ryzyko)
+    - Rozwiązanie - Solidna konstrukcja boiska
