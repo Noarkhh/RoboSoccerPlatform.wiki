@@ -2,11 +2,15 @@
 
 ## Wizja produktu
 
-Celem projektu jest stworzenie platformy umożliwijającej przeprowadzanie rozgrywek piłki robotów mobilnych. W grze biorą udział dwie drużyny, gdzie warunkiem wygranej jest zdobycie większej liczby bramek niż drużyna przeciwna. Tutaj podobieństwa do piłki nożnej się kończą, ponieważ na boisku każdą drużynę, zamiast piłkarzy, reprezentuje jeden robot, który jest zbiorowo kontrolowany przez członków drużyny.
+Celem projektu jest stworzenie platformy umożliwiającej przeprowadzanie rozgrywek piłki robotów mobilnych. W grze biorą udział dwie drużyny, gdzie warunkiem wygranej jest zdobycie większej liczby bramek niż drużyna przeciwna. Tutaj podobieństwa do piłki nożnej się kończą, ponieważ na boisku każdą drużynę, zamiast piłkarzy, reprezentuje jeden robot, który jest zbiorowo kontrolowany przez członków drużyny.
 
-W każdym momencie zachowanie robota jest determinowane poprzez agregację decyzji wszystkich członków drużyny przy pomocy odpowiedniego algorytmu. Gracze za pomocą intuicyjnego graficznego interfejsu składającego się z dwóch suwaków odpowiadających za regulację skrętu i prędkości wyrażają itencje co do oczekiwanego zachowania robota. Na podstawie "głosów" członków drużyny determinowany jest następny ruch robota.
+W każdym momencie zachowanie robota jest determinowane poprzez agregację decyzji wszystkich członków drużyny przy pomocy odpowiedniego algorytmu. Gracze za pomocą intuicyjnego graficznego interfejsu, składającego się z dwóch suwaków odpowiadających za regulację skrętu i prędkości wyrażają intencje co do oczekiwanego zachowania robota. Na podstawie "głosów" członków drużyny determinowany jest następny ruch robota. 
 
-Głównym założeniem i celem zabawy jest wynagradzanie zgrania członków drużyny w dynamicznym środowisku, jakim jest mecz piłki robotów. Robot kontrolowany przez dobrze współpracującą drużynę będzie miał większe szasne na wymanewrowanie przeciwników i umieszczenie piłki w bramce.
+Ponadto roboty mają również możliwość gry autonomicznej. W tym trybie robot nie jest sterowany przez żadnego gracza, lecz samodzielnie na podstawie informacji zebranych z posiadanych sensorów podejmuje decyzje o swoich działaniach w meczu. Daje to możliwość do przeprowadzenia rozgrywki w której drużyna graczy steruje jednym robotem, a drugi działa autonomicznie. Kto by pomyślał, że rozgrywka na miarę pojedynku Deep Blue z Garrym Kasparovem odbędzie się na boisku piłki nożnej robotów mobilnych.
+
+Do gry wykorzystywane są dwa roboty JetRacer ROS AI Kit, posiadające liczne użyteczne systemy i układy. Znajdujące się na nim płytki o dużej mocy obliczeniowej, pozwalają na szybką komunikację sieciową jak i również dają możliwość dobrego działania algorytmów odpowiedzialnych za autonomiczną grę robota. Części takie jak kamera i lidar, pozwalają na sczytywanie licznych informacji z otoczenia robotów, które następnie mogą być przetworze i użyte przez wcześniej wspomniane algorytmy. 
+
+Głównym założeniem i celem zabawy jest wynagradzanie zgrania członków drużyny w dynamicznym środowisku, jakim jest mecz piłki robotów. Robot kontrolowany przez dobrze współpracującą drużynę będzie miał większe szanse na wymanewrowanie przeciwników i umieszczenie piłki w bramce.
 
 ## Motywacja
 
